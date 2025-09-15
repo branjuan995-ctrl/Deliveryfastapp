@@ -1,0 +1,1 @@
+# Delivery Fast App v1.1\n\nVersión 1.1 - HTML frontend.
